@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MightBoard: a scorekeeper for in-person card matches</title>
+<meta name="description" content="MightBoard is a free scorekeeper for in-person Riftbound matches played with physical cards: score, battlefield control, XP, showdown Might, 1v1 and 2v2.">
+<meta property="og:title" content="MightBoard">
+<meta property="og:description" content="A free scorekeeper for in-person Riftbound matches: score, battlefields, XP, showdowns, 1v1 and 2v2.">
+<meta property="og:image" content="https://mario-velasco.github.io/img/icon-512.png">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:dark;--bg:#0b0c10;--sf:#15171c;--line:#2a2d35;--ink:#f1ede6;--mut:#a9a6a0;--gold:#ffc870;--blue:#4fa3ff;--red:#ff5a5f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(38px,6.4vw,62px)}
+h2{font-size:clamp(30px,4vw,40px);margin-bottom:14px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.lead{font-size:19px;color:var(--mut)}
+nav{position:sticky;top:0;z-index:2;background:rgba(11,12,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:60px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;flex:none}
+nav .brand img{width:32px;height:32px;border-radius:8px}
+nav .links{display:flex;gap:18px;overflow-x:auto;margin-inline-start:auto}
+nav .links a{flex:none;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}
+nav .links a:hover{color:var(--ink)}
+.hero{padding:56px 0 0;background:radial-gradient(900px 500px at 75% 30%,#2a2113 0%,transparent 70%),radial-gradient(700px 500px at 10% 90%,#10213a 0%,transparent 70%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
+.hero .copy{padding-bottom:72px}
+.hero h1 span{color:var(--gold)}
+.hero .lead{margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--gold);color:var(--gold)}
+.btn.main{background:var(--gold);color:#1b1408}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.fine{font-size:14px;color:var(--mut);margin-top:18px}
+.phone{justify-self:center;width:min(340px,100%);border:10px solid #23262e;border-bottom:0;border-radius:44px 44px 0 0;overflow:hidden;background:#000;box-shadow:0 -10px 60px rgba(255,200,112,.12);aspect-ratio:600/1100}
+.phone img{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:28px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card p{color:var(--mut);margin:0;font-size:16px}
+.card .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:8px;vertical-align:middle}
+.no{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px 24px;padding:0;margin:24px 0 0;list-style:none}
+.no li{padding-inline-start:28px;position:relative;color:var(--mut)}
+.no li::before{content:"";position:absolute;left:4px;top:.65em;width:12px;height:2px;background:var(--red)}
+.no b{color:var(--ink)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 16px;margin-top:24px}
+.shots figure{flex:0 0 min(260px,72vw);margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);background:#000;aspect-ratio:600/1305}
+.shots figcaption{font-size:15px;color:var(--mut);margin-top:10px}
+.shots figcaption b{display:block;color:var(--ink)}
+.row{display:flex;gap:10px;justify-content:flex-end}
+.row button{font:inherit;font-weight:700;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:40px;align-items:center}
+video{display:block;width:100%;height:auto;max-width:340px;border-radius:26px;border:1px solid var(--line);background:#000;justify-self:center}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}
+.dl .card h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.dl .card h3 small{font-size:14px;color:var(--mut);font-weight:600}
+.dl ol{margin:12px 0 18px;padding-inline-start:20px;color:var(--mut);font-size:16px}
+.soon{color:var(--mut)}
+.steps{color:var(--mut);padding-inline-start:20px;margin:18px 0 0}
+.legal{background:var(--sf)}
+.legal blockquote{margin:0 0 16px;padding:16px 20px;border-inline-start:3px solid var(--gold);background:var(--bg);border-radius:0 12px 12px 0;max-width:80ch}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media(max-width:820px){
+.hero .w,.demo{grid-template-columns:minmax(0,1fr)}
+.hero .copy{padding-bottom:12px}
+.phone{width:min(300px,86%)}
+nav .links a:not([href="#screens"]):not([href="#download"]){display:none}
+}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a class="brand" href="#top"><img src="img/icon-512.png" alt="" width="32" height="32">MightBoard</a>
+<div class="links"><a href="#features">Features</a><a href="#screens">Screens</a><a href="#download">Download</a><a href="#demo">Demo</a><a href="#legal">Legal</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+<div class="copy">
+<h1>Keep score at the table, <span>not on paper.</span></h1>
+<p class="lead">MightBoard is a free phone scorekeeper for in-person Riftbound matches played with physical cards. It tracks the score, who holds each battlefield, each player's XP and the Might in a showdown, for 1v1 games to 8 points and 2v2 games to 11.</p>
+<div class="btns"><a class="btn main" href="#download">Download for Android</a><a class="btn" href="#demo">Watch the 54 s demo</a></div>
+<p class="fine">In English and Spanish. Fan project. Not an official Riot Games product. Free, no ads, no accounts.</p>
+</div>
+<div class="phone"><img src="img/game.webp" alt="A 1v1 game in MightBoard: Beto leads 2 to 1, each player holds one battlefield, and the round clock is running." width="600" height="1305"></div>
+</div></header>
+
+<main>
+<section id="features"><div class="w">
+<h2>Everything you used to write down</h2>
+<p class="lead">Players enter every action by hand, and every action can be undone. The cards stay on the table; the phone keeps the count.</p>
+<div class="grid" id="feat"></div>
+<h3 style="margin-top:44px">What it does not do</h3>
+<ul class="no" id="no"></ul>
+</div></section>
+
+<section id="screens"><div class="w">
+<h2>Screens</h2>
+<p class="lead">In English or Spanish. Battlefield names and card text stay in English, as Riot Games publishes them.</p>
+<div class="shots" id="shots" tabindex="0" aria-label="Screenshots"></div>
+<div class="row"><button type="button" id="prev" aria-label="Previous screenshot">&larr;</button><button type="button" id="next" aria-label="Next screenshot">&rarr;</button></div>
+</div></section>
+
+<section id="demo"><div class="w demo">
+<div>
+<h2>A whole game in under a minute</h2>
+<p class="lead">The demo runs on an iPhone simulator. The white circles mark each tap.</p>
+<ol class="steps" id="steps"></ol>
+</div>
+<video controls playsinline preload="metadata" poster="media/demo-poster.webp" width="540" height="1174">
+<source src="media/demo.mp4" type="video/mp4">
+<a href="media/demo.mp4">Download the demo video (MP4, 4 MB)</a>
+</video>
+</div></section>
+
+<section id="download"><div class="w">
+<h2>Download</h2>
+<p class="lead">Version 0.7.0. Free, and it stays free.</p>
+<div class="dl">
+<div class="card">
+<h3>Android <small>APK · 54 MB · Android 7.0+</small></h3>
+<ol><li>Download the APK on your phone.</li><li>Open it and allow installs from your browser when Android asks.</li><li>Updates install over the previous version and keep your names and wins.</li></ol>
+<a class="btn main" href="https://github.com/mario-velasco/mario-velasco.github.io/releases/download/v0.7.0/mightboard-0.7.0.apk">Download MightBoard 0.7.0</a>
+</div>
+<div class="card">
+<h3>Google Play and App Store</h3>
+<p class="soon">Planned, as free apps. MightBoard is waiting on Riot Games' review of its developer application before it goes to the stores.</p>
+</div>
+</div>
+</div></section>
+
+<section id="legal" class="legal"><div class="w">
+<h2>Legal</h2>
+<p>MightBoard is an independent fan project. The battlefield names, text and art belong to Riot Games; the app shows them so players can recognise the cards on their table. The MightBoard name and icon are original.</p>
+<blockquote>MightBoard isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</blockquote>
+<blockquote>MightBoard was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</blockquote>
+<p><a href="privacy.html">Privacy policy</a>: the app collects nothing.</p>
+</div></section>
+</main>
+
+<footer><div class="w">
+<span>MightBoard · fan project · 2026</span>
+<span><a href="privacy.html">Privacy</a> · <a href="https://github.com/mario-velasco/mario-velasco.github.io/issues">Contact</a></span>
+</div></footer>
+
+<script>
+{
+const feat=[
+['var(--gold)','Score and battlefields','Each side’s score with pips to the target, and who controls each battlefield, shown with its official art and text.'],
+['var(--blue)','Hold points on pass turn','Passing the turn adds a point for each battlefield the active player holds. Undo it with one tap if the table disagrees.'],
+['var(--red)','Showdown Might','Add each unit’s Might for attacker and defender; the app says who would win the fight. You decide whether to apply it.'],
+['var(--gold)','Baron Pit and Ivern’s Brush','Add the Baron Pit as a third battlefield, or swap a battlefield for the Brush token and back.'],
+['var(--blue)','2v2 to 11','Two teams, three battlefields, a shared score and the turn order around the table.'],
+['var(--red)','XP per player','A counter for each player that never drops below zero.'],
+['var(--gold)','Round clock','Optional 30, 50 or 60 minute timer for timed rounds. Tap to pause.'],
+['var(--blue)','A d20 for who goes first','Each side rolls a 3D twenty-sided die. Ties roll again.']
+];
+document.getElementById('feat').innerHTML=feat.map(f=>`<div class="card"><h3><span class="dot" style="background:${f[0]}"></span>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
+
+const no=[
+['No gameplay simulation:','no cards, decks, hands or zones.'],
+['No online play:','it works offline, for people at the same table.'],
+['No accounts','and no data leaves the phone.'],
+['No rankings,','leaderboards, win rates or matchup data.'],
+['No ads','and no payments.']
+];
+document.getElementById('no').innerHTML=no.map(n=>`<li><b>${n[0]}</b> ${n[1]}</li>`).join('');
+
+const shots=[
+['setup','Set up a match','Names, each player’s battlefield and the format.','The setup screen with Ana and Beto and their battlefields.'],
+['dice','Roll for first player','A 3D d20 for each side.','Two d20s rolled 3 and 14: Beto goes first.'],
+['game','Play','Score, holds, XP and the clock.','A 1v1 game: Beto 2, Ana 1, each holding one battlefield.'],
+['showdown','Showdown','Might for each side and the result.','The showdown sheet: Ana defends with 3 Might, Beto attacks with 4 and conquers.'],
+['pit','Baron Pit and Brush','A third battlefield and the Brush token.','A game with the Baron Pit added and Reaver\u2019s Row covered by the Brush.'],
+['teams','2v2','Teams, three battlefields, score to 11.','A 2v2 game: Ana and Carla against Beto and Dani, with three battlefields.'],
+['settings','Settings','English or Spanish, or the phone\u2019s language.','The settings sheet: language set to English, with Español and same as the phone as the other choices.']
+];
+const box=document.getElementById('shots');
+box.innerHTML=shots.map(s=>`<figure><img src="img/${s[0]}.webp" alt="${s[3]}" width="600" height="1305" loading="lazy"><figcaption><b>${s[1]}</b>${s[2]}</figcaption></figure>`).join('');
+const go=d=>{const f=box.querySelector('figure');box.scrollBy({left:d*(f.offsetWidth+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+document.getElementById('next').addEventListener('click',()=>go(1));
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+
+const steps=['Pick battlefields and roll the d20','Start a 50 minute round','Gain XP and conquer a battlefield','Settle a showdown by Might','Add the Baron Pit','Score holds on pass turn','Switch to 2v2'];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li>${s}</li>`).join('');
+}
+</script>
+</body>
+</html>

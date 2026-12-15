@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<!-- MightBoard: a battlefield tile with the conquest flag. -->
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="75%">
+    <stop offset="0" stop-color="#20232c"/><stop offset="1" stop-color="#0B0C10"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFE3AE"/><stop offset="1" stop-color="#E9A445"/>
+  </linearGradient>
+  <clipPath id="hex"><path d="M512 150 L826 331 L826 693 L512 874 L198 693 L198 331 Z"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g>
+  <g clip-path="url(#hex)">
+    <rect width="1024" height="1024" fill="#1a1d25"/>
+    <path d="M0 1024 L1024 0 L1024 1024 Z" fill="#4FA3FF" opacity="0.22"/>
+    <path d="M0 1024 L0 0 L1024 0 Z" fill="#FF5A5F" opacity="0.22"/>
+  </g>
+  <path d="M512 150 L826 331 L826 693 L512 874 L198 693 L198 331 Z" fill="none" stroke="url(#gold)" stroke-width="40" stroke-linejoin="round"/>
+  <line x1="430" y1="300" x2="430" y2="740" stroke="#F4C06A" stroke-width="44" stroke-linecap="round"/>
+  <path d="M452 312 C540 280 600 350 690 318 L690 520 C600 552 540 482 452 514 Z" fill="url(#gold)"/>
+</g>
+</svg>
