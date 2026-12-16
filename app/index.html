@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Replaced by `flutter build web --base-href`. -->
+  <base href="/app/">
+
+  <meta charset="UTF-8">
+  <meta name="description" content="Score keeper for in-person matches of Riot Games’ trading card game: score, battlefields, showdowns, XP, clock and dice.">
+  <!-- Lay the app out under the notch and home indicator; SafeArea keeps
+       the board clear of them. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0C10">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Installed from Safari's Share → Add to Home Screen. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MightBoard">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>MightBoard</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0B0C10; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; animation: pulse 1.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { #loading img { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="loading" aria-label="Loading MightBoard"><img src="icons/Icon-192.png" alt=""></div>
+  <script>
+    // Drop the splash once Flutter draws its first frame.
+    window.addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+    // Offline cache (see sw.js). Only over HTTPS or on localhost.
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+    }
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

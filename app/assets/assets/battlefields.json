@@ -1,0 +1,552 @@
+[
+ {
+  "id": "ogn-275",
+  "name": "Altar to Unity",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, play a 1 :rb_might: Recruit unit token in your base."
+ },
+ {
+  "id": "ogn-276",
+  "name": "Aspirant's Climb",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "Increase the points needed to win the game by 1."
+ },
+ {
+  "id": "ogn-277",
+  "name": "Back-Alley Bar",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When a unit moves from here, give it +1 :rb_might: this turn."
+ },
+ {
+  "id": "ogn-278",
+  "name": "Bandle Tree",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "You may hide an additional card here."
+ },
+ {
+  "id": "ogn-279",
+  "name": "Fortified Position",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 :rb_might: while it's a defender.)"
+ },
+ {
+  "id": "ogn-280",
+  "name": "Grove of the God-Willow",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, draw 1."
+ },
+ {
+  "id": "ogn-281",
+  "name": "Hallowed Tomb",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty."
+ },
+ {
+  "id": "ogn-282",
+  "name": "Monastery of Hirana",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you conquer here, you may spend a buff to draw 1."
+ },
+ {
+  "id": "ogn-283",
+  "name": "Navori Fighting Pit",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+ },
+ {
+  "id": "ogn-284",
+  "name": "Obelisk of Power",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "At the start of each player's first Beginning Phase, that player channels 1 rune."
+ },
+ {
+  "id": "ogn-285",
+  "name": "Reaver's Row",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you defend here, you may move a friendly unit here to base."
+ },
+ {
+  "id": "ogn-286",
+  "name": "Reckoner's Arena",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, activate the conquer effects of units here."
+ },
+ {
+  "id": "ogn-287",
+  "name": "Sigil of the Storm",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you conquer here, recycle one of your runes."
+ },
+ {
+  "id": "ogn-288",
+  "name": "Startipped Peak",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, you may channel 1 rune exhausted."
+ },
+ {
+  "id": "ogn-289",
+  "name": "Targon's Peak",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you conquer here, ready 2 runes at the end of this turn."
+ },
+ {
+  "id": "ogn-290",
+  "name": "The Arena's Greatest",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "At the start of each player's first Beginning Phase, that player gains 1 point."
+ },
+ {
+  "id": "ogn-291",
+  "name": "The Candlelit Sanctum",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order."
+ },
+ {
+  "id": "ogn-292",
+  "name": "The Dreaming Tree",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1."
+ },
+ {
+  "id": "ogn-293",
+  "name": "The Grand Plaza",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you hold here, if you have 7+ units here, you win the game."
+ },
+ {
+  "id": "ogn-294",
+  "name": "Trifarian War Camp",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "Units here have +1 :rb_might:. (This includes attackers.)"
+ },
+ {
+  "id": "ogn-295",
+  "name": "Vilemaw's Lair",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "Units can't move from here to base."
+ },
+ {
+  "id": "ogn-296",
+  "name": "Void Gate",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)"
+ },
+ {
+  "id": "ogn-297",
+  "name": "Windswept Hillock",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "Units here have [Ganking]. (They can move from battlefield to battlefield.)"
+ },
+ {
+  "id": "ogn-298",
+  "name": "Zaun Warrens",
+  "setId": "OGN",
+  "setLabel": "Origins",
+  "text": "When you conquer here, discard 1, then draw 1."
+ },
+ {
+  "id": "sfd-207",
+  "name": "Emperor's Dais",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, you may pay :rb_energy_1: and return a unit you control here to its owner's hand. If you do, play a 2 :rb_might: Sand Soldier unit token here.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-208",
+  "name": "Forge of the Fluft",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "While you control this battlefield, friendly legends have \":rb_exhaust:: Attach an Equipment you control to a unit you control.\"",
+  "rotated": true
+ },
+ {
+  "id": "sfd-209",
+  "name": "Forgotten Monument",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "Players can't score here until their third turn.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-210",
+  "name": "Hall of Legends",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, you may pay :rb_energy_1: to ready your legend.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-211",
+  "name": "Marai Spire",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "While you control this battlefield, friendly [Repeat] costs cost :rb_energy_1: less.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-212",
+  "name": "Minefield",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, put the top 2 cards of your Main Deck into your trash.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-213",
+  "name": "Ornn's Forge",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "While you control this battlefield, the first friendly non-token gear played each turn costs :rb_energy_1: less.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-214",
+  "name": "Power Nexus",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you hold here, you may pay :rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow: to score 1 point.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-215",
+  "name": "Ravenbloom Conservatory",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you defend here, reveal the top card of your Main Deck. If it's a spell, put it in your hand. Otherwise, recycle it.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-216",
+  "name": "Rockfall Path",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "Units can't be played here.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-217",
+  "name": "Seat of Power",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, draw 1 for each other battlefield you or allies control.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-218",
+  "name": "Sunken Temple",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here with one or more [Mighty] units, you may pay :rb_energy_1: to draw 1. (A unit is Mighty while it has 5+ :rb_might:.)",
+  "rotated": true
+ },
+ {
+  "id": "sfd-219",
+  "name": "The Papertree",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you hold here, each player channels 1 rune exhausted.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-220",
+  "name": "Treasure Hoard",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, you may pay :rb_energy_1: to play a Gold gear token exhausted.",
+  "rotated": true
+ },
+ {
+  "id": "sfd-221",
+  "name": "Veiled Temple",
+  "setId": "SFD",
+  "setLabel": "Spiritforged",
+  "text": "When you conquer here, you may ready a friendly gear. If it's an Equipment, you may detach it.",
+  "rotated": true
+ },
+ {
+  "id": "unl-t01",
+  "name": "Baron Pit",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "(You can't start the game with a token battlefield.)\nUnits can move here from anywhere.",
+  "token": true,
+  "rotated": true
+ },
+ {
+  "id": "unl-t03",
+  "name": "Brush",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "Bird, Cat, Dog, Poro, and Ivern units here have +1 :rb_might:.\nWhen you score here, you may replace this with the battlefield it replaced.",
+  "token": true
+ },
+ {
+  "id": "unl-205",
+  "name": "Abandoned Hall",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When a player plays a spell, they may give a unit they control here +1 :rb_might: this turn."
+ },
+ {
+  "id": "unl-206",
+  "name": "Altar of Blood",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "If a unit here would die during combat, its controller may pay :rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow: to heal it, exhaust it, and recall it instead."
+ },
+ {
+  "id": "unl-207",
+  "name": "Amateur Recital",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When you hold here, you may move a unit at a battlefield to its base."
+ },
+ {
+  "id": "unl-208",
+  "name": "Black Flame Altar",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "Units here with [Temporary] have [Shield]. (+1 :rb_might: while they're defenders.)"
+ },
+ {
+  "id": "unl-209",
+  "name": "Dusk Rose Lab",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "At the start of your Beginning Phase, you may kill a unit you control here to draw 1. (This happens before scoring.)"
+ },
+ {
+  "id": "unl-210",
+  "name": "Forbidding Waste",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "While a unit here is defending alone, it has -2 :rb_might:. (It's alone if there are no other friendly units here.)"
+ },
+ {
+  "id": "unl-211",
+  "name": "Forgotten Library",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "While you control this battlefield, when you play a spell, if you spent :rb_energy_4: or more, [Predict]. (Look at the top card of your Main Deck. You may recycle it.)"
+ },
+ {
+  "id": "unl-212",
+  "name": "Frozen Fortress",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "At the start of each player's Beginning Phase, deal 1 to each unit here. (This happens before scoring.)"
+ },
+ {
+  "id": "unl-213",
+  "name": "Gardens of Becoming",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "Units here have \":rb_exhaust:: Gain 1 XP.\""
+ },
+ {
+  "id": "unl-214",
+  "name": "Ripper's Bay",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When a unit here is returned to a player's hand, that player may pay :rb_energy_1: to channel 1 rune exhausted."
+ },
+ {
+  "id": "unl-215",
+  "name": "Star Spring",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "The first time a player plays a non-token unit here each turn, they may move another unit they control here to its base."
+ },
+ {
+  "id": "unl-216",
+  "name": "The Academy",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When you hold here, give your next spell this turn [Repeat] equal to its base cost. (You may pay the additional cost to repeat the spell's effect.)"
+ },
+ {
+  "id": "unl-217",
+  "name": "Trapping Grounds",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When you conquer here, if you assigned 3 or more excess damage, play a 1 :rb_might: Bird unit token with [Deflect]."
+ },
+ {
+  "id": "unl-218",
+  "name": "Valley of Idols",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When a player plays a unit here, they may pay :rb_energy_1: to [Buff] it. (Give it a +1 :rb_might: buff if it doesn't have one.)"
+ },
+ {
+  "id": "unl-219",
+  "name": "Vaults of Helia",
+  "setId": "UNL",
+  "setLabel": "Unleashed",
+  "text": "When you hold here, your non-token units cost :rb_energy_1: more to play this turn."
+ },
+ {
+  "id": "ven-157",
+  "name": "Dragon Roost",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "Any player may pay :rb_rune_rainbow::rb_rune_rainbow: as an additional cost to play a Dragon. If they do, they play it to this battlefield."
+ },
+ {
+  "id": "ven-158",
+  "name": "Heisho, Shell of the World",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "Players ignore [Deflect] while paying for spells and abilities choosing something here."
+ },
+ {
+  "id": "ven-159",
+  "name": "Kinkou Temple",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "Units here with [Tank] have +1 :rb_might:."
+ },
+ {
+  "id": "ven-160",
+  "name": "Mystic Vortex",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "During showdowns here, cards with [Reaction] cost :rb_rune_rainbow: more to play. (Hidden cards have [Reaction].)"
+ },
+ {
+  "id": "ven-161",
+  "name": "Piltovan Forge",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "While you control this battlefield, the first friendly gear activated ability played each turn costs :rb_energy_1: less."
+ },
+ {
+  "id": "ven-162",
+  "name": "Protective Sands",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "When you conquer here, if you control 4 or fewer runes, you may pay :rb_energy_1: to draw 1."
+ },
+ {
+  "id": "ven-163",
+  "name": "Risen Altar",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "[Empower] costs of your units here cost :rb_energy_1: or :rb_rune_rainbow: less."
+ },
+ {
+  "id": "ven-164",
+  "name": "Sandswept Tomb",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "Each spell that chooses one or more units here that are friendly to it costs :rb_rune_rainbow: less."
+ },
+ {
+  "id": "ven-165",
+  "name": "Shadow Temple",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "When you hold here, [Burn 3]. (Put the top 3 cards of your Main Deck into your trash.)"
+ },
+ {
+  "id": "ven-166",
+  "name": "Threshold of the Gray",
+  "setId": "VEN",
+  "setLabel": "Vendetta",
+  "text": "When combat starts here, the attacker and defender each [Add] :rb_energy_1:."
+ },
+ {
+  "id": "rad-157",
+  "name": "Bandle Scouts' Academy",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "When you hide a card here, play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, :rb_exhaust:: [Add] :rb_rune_rainbow:.\")"
+ },
+ {
+  "id": "rad-158",
+  "name": "Black Market",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": ":rb_rune_rainbow::rb_rune_rainbow:: Draw 1. Each player may use this ability once on their turn (even if they don't control this battlefield)."
+ },
+ {
+  "id": "rad-159",
+  "name": "Black Rose Sanctum",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "For each player, the first time each turn a non-token unit they control dies here, they play a 1 :rb_might: Recruit unit token to their base."
+ },
+ {
+  "id": "rad-160",
+  "name": "Cosmic Vista",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "When you hold here, if your Rune Deck is empty, you score 1 point."
+ },
+ {
+  "id": "rad-161",
+  "name": "Durand Memorial",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "When you defend here, choose a unit you control here. Give it [Tank] this combat. (It must be assigned combat damage first.)"
+ },
+ {
+  "id": "rad-162",
+  "name": "Firelights' Hideout",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "When you conquer here, the next unit you play this turn has [Accelerate]. (You may pay :rb_energy_1: and a Power of its Domain as an additional cost to have it enter ready.)"
+ },
+ {
+  "id": "rad-163",
+  "name": "Hunters' Circle",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "For each player, the first unit or gear they play here on their turn costs :rb_energy_1: less."
+ },
+ {
+  "id": "rad-164",
+  "name": "Packed Amphitheater",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "Champion units here have +1 :rb_might:."
+ },
+ {
+  "id": "rad-165",
+  "name": "Rakelstake",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "For each player, the first time they play a unit or gear here each turn, they [Predict]. (They look at the top card of their Main Deck. They may recycle it.)"
+ },
+ {
+  "id": "rad-166",
+  "name": "Ruined Monastery",
+  "setId": "RAD",
+  "setLabel": "Radiance",
+  "text": "When you conquer here, you may discard 1 and channel 1 rune exhausted."
+ }
+]
