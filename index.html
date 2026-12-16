@@ -89,7 +89,7 @@ nav .links a:not([href="#screens"]):not([href="#download"]){display:none}
 <div class="copy">
 <h1>Keep score at the table, <span>not on paper.</span></h1>
 <p class="lead">MightBoard is a free phone scorekeeper for in-person Riftbound matches played with physical cards. It tracks the score, who holds each battlefield, each player's XP and the Might in a showdown, for 1v1 games to 8 points and 2v2 games to 11.</p>
-<div class="btns"><a class="btn main" href="#download">Download for Android</a><a class="btn" href="#demo">Watch the 54 s demo</a></div>
+<div class="btns"><a class="btn main" href="#download">Download for Android</a><a class="btn" href="#demo">Watch the 64 s demo</a></div>
 <p class="fine">In English and Spanish. Fan project. Not an official Riot Games product. Free, no ads, no accounts.</p>
 </div>
 <div class="phone"><img src="img/game.webp" alt="A 1v1 game in MightBoard: Beto leads 2 to 1, each player holds one battlefield, and the round clock is running." width="600" height="1305"></div>
@@ -119,18 +119,18 @@ nav .links a:not([href="#screens"]):not([href="#download"]){display:none}
 </div>
 <video controls playsinline preload="metadata" poster="media/demo-poster.webp" width="540" height="1174">
 <source src="media/demo.mp4" type="video/mp4">
-<a href="media/demo.mp4">Download the demo video (MP4, 4 MB)</a>
+<a href="media/demo.mp4">Download the demo video (MP4, 5 MB)</a>
 </video>
 </div></section>
 
 <section id="download"><div class="w">
 <h2>Download</h2>
-<p class="lead">Version 0.8.0. Free, and it stays free.</p>
+<p class="lead">Version 0.9.0. Free, and it stays free.</p>
 <div class="dl">
 <div class="card">
 <h3>Android <small>APK · 59 MB · Android 7.0+</small></h3>
 <ol><li>Download the APK on your phone.</li><li>Open it and allow installs from your browser when Android asks.</li><li>Updates install over the previous version and keep your names and wins. If you installed 0.7.0, uninstall it first: since 0.7.1 it installs as a new app.</li></ol>
-<a class="btn main" href="https://github.com/mario-velasco/mario-velasco.github.io/releases/download/v0.8.0/mightboard-0.8.0.apk">Download MightBoard 0.8.0</a>
+<a class="btn main" href="https://github.com/mario-velasco/mario-velasco.github.io/releases/download/v0.9.0/mightboard-0.9.0.apk">Download MightBoard 0.9.0</a>
 </div>
 <div class="card">
 <h3>Google Play and App Store</h3>
@@ -156,7 +156,7 @@ nav .links a:not([href="#screens"]):not([href="#download"]){display:none}
 <script>
 {
 const feat=[
-['var(--gold)','Score and battlefields','Each side’s score with pips to the target, and who controls each battlefield, shown with its official art and text.'],
+['var(--gold)','Score and battlefields','Each side’s score with pips to the target, and who controls each battlefield. Tap one to see its card and rules text; menus turn to face whoever’s turn it is.'],
 ['var(--blue)','Hold points on pass turn','Passing the turn adds a point for each battlefield the active player holds. Undo it with one tap if the table disagrees.'],
 ['var(--red)','Showdown Might','Add each unit’s Might for attacker and defender; the app says who would win the fight. You decide whether to apply it.'],
 ['var(--gold)','Baron Pit and Ivern’s Brush','Add the Baron Pit as a third battlefield, or swap a battlefield for the Brush token and back.'],
@@ -178,10 +178,10 @@ document.getElementById('no').innerHTML=no.map(n=>`<li><b>${n[0]}</b> ${n[1]}</l
 
 const shots=[
 ['setup','Set up a match','Names, each player’s battlefield and the format.','The setup screen with Ana and Beto and their battlefields.'],
-['dice','Roll for first player','A 3D d20 for each side.','Two d20s rolled 3 and 14: Beto goes first.'],
-['game','Play','Score, holds, XP and the clock.','A 1v1 game: Beto 2, Ana 1, each holding one battlefield.'],
-['showdown','Showdown','Might for each side and the result.','The showdown sheet: Ana defends with 3 Might, Beto attacks with 4 and conquers.'],
-['pit','Baron Pit and Brush','A third battlefield and the Brush token.','A game with the Baron Pit added and Reaver\u2019s Row covered by the Brush.'],
+['dice','Roll for first player','A 3D d20 for each side.','Two d20s rolled 13 and 2: Ana goes first.'],
+['game','Play','Score, holds, XP and the clock.','A 1v1 game: Ana 2, Beto 1, each holding one battlefield.'],
+['showdown','Showdown','Might for each side and the result.','The showdown sheet: Beto defends with 3 Might, Ana attacks with 4 and conquers.'],
+['pit','Baron Pit and Brush','A third battlefield and the Brush token.','A game with the Baron Pit added and the Grove of the God-Willow covered by the Brush.'],
 ['teams','2v2','Teams, three battlefields, score to 11.','A 2v2 game: Ana and Carla against Beto and Dani, with three battlefields.'],
 ['settings','Settings','English or Spanish, or the phone\u2019s language.','The settings sheet: language set to English, with Español and same as the phone as the other choices.']
 ];
